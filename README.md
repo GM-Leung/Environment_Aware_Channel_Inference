@@ -1,2 +1,2 @@
 # Environment-Aware-Channel-Inference
-Simulation codes for "Environment-Aware Channel Inference via Cross-Modal Flow: From Multimodal Sensing to Wireless Channels," by Guangming Liang, Mingjie Yang, Dongzhu Liu, Paul Henderson, Lajos Hanzo, IEEE Trans. Mob. Comput., 2026.
+The source code is currently being organized and will be released soon.
